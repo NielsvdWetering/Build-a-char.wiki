@@ -1,0 +1,1 @@
+![build-a-char_wireframe](https://github.com/NielsvdWetering/Build-a-char/assets/82577971/a7e4ab2c-840f-47d4-915e-14d27933b770)
