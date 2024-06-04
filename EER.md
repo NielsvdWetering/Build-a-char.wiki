@@ -1,1 +1,1 @@
-![build-a-char_EER](https://github.com/NielsvdWetering/Build-a-char/assets/82577971/37b1ea43-0290-4c01-acc8-19f7d4b6c50f)
+![build-a-char_EER_v2](https://github.com/NielsvdWetering/Build-a-char/assets/82577971/2eb57f5a-cae0-4b5a-9b09-58b101e55454)
