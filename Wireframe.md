@@ -5,4 +5,4 @@
 ![IMG_0888](https://github.com/NielsvdWetering/Build-a-char/assets/46904611/6578c3dc-bb25-4341-b038-af4064746473)
 
 # Character overview page: 
-![340081082-25bad8cf-a2fa-4259-9da8-ad7d6a957f30](https://github.com/NielsvdWetering/Build-a-char/assets/91194082/874042cf-4cfd-48ca-a65a-497f1168e533)
+![340081082-25bad8cf-a2fa-4259-9da8-ad7d6a957f30](https://github.com/NielsvdWetering/Build-a-char/assets/91194082/a6b7ef5b-66dc-43ac-b4f1-6fd279df5afa)
